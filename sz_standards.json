@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "bundleVersion": "2026.12.01",
+  "updatedAt": "2026-12-19",
+  "sourceLabel": "内置权威库（截至 2026 年 12 月）",
+  "minWage": [
+    {
+      "from": "2026-09-01",
+      "monthly": 2700,
+      "hourly": 25.4,
+      "note": "粤府函〔2026〕188号（2026-09-01起）",
+      "url": "https://hrss.sz.gov.cn/tzgg/content/post_12954870.html"
+    },
+    {
+      "from": "2025-03-01",
+      "monthly": 2520,
+      "hourly": 23.7,
+      "note": "粤府函〔2025〕23号（2025-03-01起）",
+      "url": ""
+    },
+    {
+      "from": "2022-01-01",
+      "monthly": 2360,
+      "hourly": 22.2,
+      "note": "深人社规〔2021〕11号（2022-01-01起）",
+      "url": ""
+    },
+    {
+      "from": "2018-08-01",
+      "monthly": 2200,
+      "hourly": 20.3,
+      "note": "深人社规〔2018〕14号（2018-08-01起）",
+      "url": ""
+    },
+    {
+      "from": "2017-06-01",
+      "monthly": 2130,
+      "hourly": 19.5,
+      "note": "2017年标准",
+      "url": ""
+    }
+  ],
+  "avgWageTable": [
+    {
+      "year": 2026,
+      "statYear": 2025,
+      "szYear": 193881,
+      "szMonth": 16157,
+      "gdYear": 145651,
+      "gdMonth": 12138,
+      "natDisp": 56502,
+      "szUrl": "https://tjj.sz.gov.cn/zwgk/zfxxgkml/tjsj/tjgb/content/post_12907747.html",
+      "gdUrl": "http://www.fenyong.gov.cn/xxgk/tjxx/content/post_2201150.html",
+      "natUrl": "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962321.html"
+    },
+    {
+      "year": 2025,
+      "statYear": 2024,
+      "szYear": 185551,
+      "szMonth": 15463,
+      "gdYear": 139344,
+      "gdMonth": 11612,
+      "natDisp": 54188
+    },
+    {
+      "year": 2024,
+      "statYear": 2023,
+      "szYear": 174640,
+      "szMonth": 14553,
+      "gdYear": 131815,
+      "gdMonth": 10985,
+      "natDisp": 51821
+    },
+    {
+      "year": 2023,
+      "statYear": 2022,
+      "szYear": 164754,
+      "szMonth": 13730,
+      "gdYear": 125102,
+      "gdMonth": 10425,
+      "natDisp": 49283
+    },
+    {
+      "year": 2022,
+      "statYear": 2021,
+      "szYear": 155563,
+      "szMonth": 12964,
+      "gdYear": 118133,
+      "gdMonth": 9844,
+      "natDisp": 47412
+    }
+  ],
+  "nurseMedianTable": [
+    {
+      "pubYear": "2025年信息（2026-04发布）",
+      "statYear": 2024,
+      "medianYear": 95548,
+      "daily": 261.78,
+      "source": "深圳市人社局2026-04-14发布（现行最新）",
+      "url": "https://hrss.sz.gov.cn/attachment/1/1703/1703629/12735120.pdf"
+    },
+    {
+      "pubYear": "2024年信息",
+      "statYear": 2023,
+      "medianYear": 82500,
+      "daily": 226.03,
+      "source": "深圳市人社局发布",
+      "url": "https://hrss.sz.gov.cn/attachment/1/1572/1572960/12138162.pdf"
+    },
+    {
+      "pubYear": "2022年信息",
+      "statYear": 2021,
+      "medianYear": 70940,
+      "daily": 194.36,
+      "source": "深圳市人社局发布",
+      "url": "http://www.sz.gov.cn/attachment/1/1303/1303213/10619721.pdf"
+    }
+  ],
+  "gdResidentServiceTable": [
+    {
+      "statYear": 2022,
+      "caliber": "国有单位在岗职工",
+      "annual": 117447,
+      "daily": 321.77,
+      "note": "广东统计年鉴2023（2023年度人损标准，国有口径最新）",
+      "url": "http://www.tjldflzxw.com/mobile/info/detail/id/1282/tid/41.html"
+    },
+    {
+      "statYear": 2021,
+      "caliber": "国有单位在岗职工",
+      "annual": 111057,
+      "daily": 304.27,
+      "note": "粤高法〔2022〕53号（2022年度人损标准）",
+      "url": "http://www.tjldflzxw.com/home/info/detail/tid/103/id/714.html"
+    },
+    {
+      "statYear": 2020,
+      "caliber": "国有单位在岗职工",
+      "annual": 101006,
+      "daily": 276.73,
+      "note": "粤高法〔2021〕80号（2021年度人损标准）",
+      "url": "http://www.tjldflzxw.com/home/info/detail/tid/103/id/1128.html"
+    },
+    {
+      "statYear": 2024,
+      "caliber": "城镇非私营分行业",
+      "annual": 64555,
+      "daily": 176.86,
+      "note": "广东省统计局2025-06公布（2023年起不再单列国有分行业）",
+      "url": "https://zc.51shebao.com/detail/836680"
+    },
+    {
+      "statYear": 2023,
+      "caliber": "城镇非私营分行业",
+      "annual": 70693,
+      "daily": 193.68,
+      "note": "广东省统计局2024-06公布（粤高法〔2023〕105号口径变更后）",
+      "url": "https://www.laodonglaw.com/qqsj/181.html"
+    }
+  ],
+  "extras": {
+    "mealDaily": 50,
+    "lawyerCap": 5000,
+    "nonCompeteRate": 0.5,
+    "highTempMonthly": 300
+  }
+}
